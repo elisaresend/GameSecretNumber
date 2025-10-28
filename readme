@@ -1,0 +1,33 @@
+# Game: Secret Number
+
+Frontend game that challenges the user to guess a secret number between 1 and 10. Built with JavaScript, HTML, and CSS, focusing on code organization and simple browser interactions.
+
+🎯 Goals & Learnings
+Generate random numbers without repetition until the limit is reached.
+Track attempts and update on-screen messages.
+Manipulate the DOM to update the title, paragraph, and button states.
+Separate responsibilities into reusable functions.
+
+🛠️ Technologies
+Languages: JavaScript, HTML, CSS
+Editor: VS Code
+
+Relevant functions:
+[`guessChecker`] — checks the user's guess and updates the interface.
+[`getRandomNumber`] — generates a random number respecting the limit and avoiding repetition.
+[`restart`] — restarts the game, generates a new secret number, and resets attempts.
+[`clearField`] — clears the input field.
+[`showScreen`] — utility function to update DOM elements.
+[`showMessageInitial`] — sets the initial screen message.
+
+💻 Project Features
+Displays title and initial instruction message.
+Allows entering a number between 1 and 10 and submitting with the "Guess" button.
+Indicates whether the secret number is higher or lower and counts attempts.
+Enables the "New game" button to restart.
+Generates numbers without repetition until the defined limit is reached.
+
+🔧 Best Practices Applied
+Separation of concerns into small functions.
+Use of DOM selectors.
+Centralized styles.
